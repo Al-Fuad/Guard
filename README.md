@@ -1,16 +1,21 @@
-# guard
+# Guard
 
-A new Flutter project.
+A Flutter application for reporting and tracking cybercrime incidents with community-driven awareness and engagement features.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- **User Authentication**: Secure signup and login using Supabase Auth
+- **Incident Reporting**: Report cybercrime incidents with categories and descriptions
+- **Real-time Feed**: View and filter reported incidents in real-time
+- **Community Engagement**: Like/dislike incidents and follow other users
+- **Leaderboard**: Track top contributors based on engagement
+- **Awareness Content**: Educational content about cybercrime prevention
+- **Dark/Light Theme**: Customizable theme support
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Flutter**: Cross-platform mobile app framework
+- **GetX**: State management and dependency injection
+- **Supabase**: Backend-as-a-Service (Authentication, Database, Realtime)
+- **Google Fonts**: Typography
+- **Flutter Markdown**: Content rendering
